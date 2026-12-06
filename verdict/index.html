@@ -21,6 +21,12 @@
   <meta name="twitter:title" content="Verdict — AI image and video detector for iPhone">
   <meta name="twitter:description" content="Verdict is an AI image and video detector for iPhone that tells you whether a photo or video is real or AI-generated. Four forensic checks, a 0–100 score, and the evidence behind it — all on device. No account, no uploads.">
   <meta name="twitter:image" content="https://greg-wolny.github.io/verdict/og.png">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Verdict: AI Image Detector", "operatingSystem": "iOS 16 or later", "applicationCategory": "MultimediaApplication", "softwareVersion": "1.2.2", "dateModified": "2026-12-06", "url": "https://greg-wolny.github.io/verdict/", "downloadUrl": "https://apps.apple.com/app/id6788504545", "description": "Verdict is an AI image and video detector for iPhone that tells you whether a photo or video is real or AI-generated. Four forensic checks, a 0–100 score, and the evidence behind it — all on device. No account, no uploads.", "author": {"@type": "Person", "name": "Greg Wolny", "url": "https://greg-wolny.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "dateModified": "2026-12-06", "mainEntity": [{"@type": "Question", "name": "How can I tell if a photo is AI-generated?", "acceptedAnswer": {"@type": "Answer", "text": "Open Verdict on your iPhone, pick the photo from your library (or, with Verdict Pro, share it straight into the app), and it returns a 0–100 score with a plain-language verdict. The score combines three checks: a neural-network model trained to recognise generated imagery, inspection of the file's metadata for camera make, model, lens and exposure data, and sensor-noise analysis. Error Level Analysis is shown in the breakdown for reference but carries no weight in the score, because it measures compression history rather than synthesis. You can also do a lot of this by hand, without any app — see the full guide to how to tell if an image is AI-generated."}}, {"@type": "Question", "name": "Is there an iPhone app that detects AI-generated images?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — Verdict. It checks both photos and video, runs entirely on the iPhone with no account and no uploads, and is free to download with five free checks to try it. Verdict Pro adds unlimited checks, unlocks the full per-check breakdown and lets you check images straight from the share sheet, and starts with a free trial (3 days monthly, 7 days yearly)."}}, {"@type": "Question", "name": "Can it check videos too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Verdict samples frames across the clip, runs the AI-detection model on each sampled frame, and combines the per-frame results into one verdict. You see real frame-by-frame progress while it works, and the per-frame evidence afterwards."}}, {"@type": "Question", "name": "How accurate is it?", "acceptedAnswer": {"@type": "Answer", "text": "Verdict returns a probability, not a certainty. It is strongest on clearly synthetic imagery and on unmodified camera originals. Heavily processed phone photos — Night mode, Smart HDR, aggressive editing — and screenshots or re-compressed images carry less forensic signal, so borderline scores are more common there. That is why Verdict always shows the score and the evidence rather than a bare label."}}, {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every check runs on device, so Verdict works in airplane mode. Analysis needs no backend, which is also why nothing you scan is ever transmitted or stored anywhere."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Free to download, and your first five checks are free. Verdict Pro adds unlimited checks, unlocks the full evidence breakdown and lets you check images from the share sheet, as either a monthly subscription or a yearly plan that costs about 35% less per month. Monthly starts with a 3-day free trial, yearly with a 7-day free trial. Family Sharing is supported. Prices are shown in the App Store and on the in-app upgrade screen."}}]}
+  </script>
 </head>
 <body>
   <header class="top">
@@ -51,7 +57,7 @@
         </div>
         <div class="feature">
           <h3>Check from anywhere</h3>
-          <p>Pick a photo or a video from your library, or tap Share on any image in Photos, Safari, or Messages and choose Verdict. The result comes back in seconds — for video, with honest frame-by-frame progress — alongside a breakdown of what each check found.</p>
+          <p>Pick a photo or a video from your library — or, with Verdict Pro, tap Share on any image in Photos, Safari or Messages and choose Check with Verdict. The result comes back in seconds — for video, with honest frame-by-frame progress — alongside a breakdown of what each check found.</p>
         </div>
         <div class="feature">
           <h3>Private by design</h3>
@@ -60,6 +66,10 @@
         <div class="feature">
           <h3>Honest results</h3>
           <p>AI generators change fast, and no detector is perfect. Verdict shows you the evidence behind its score so you can weigh it with your own judgment — a strong signal, not a rubber stamp.</p>
+        </div>
+        <div class="feature">
+          <h3>Keep and share results</h3>
+          <p>Every check lands in your scan history, which you can filter to Real or AI and clear at any time. Share a result as a stamped card, or turn on Save results to albums in Settings to file each scanned photo into a Verdict — Real or Verdict — AI album.</p>
         </div>
       </div>
     </div>
@@ -71,12 +81,12 @@
       <div class="feature-grid">
         <div class="feature">
           <h3>How can I tell if a photo is AI-generated?</h3>
-          <p>Open Verdict on your iPhone, pick the photo from your library or share it into the app, and it returns a 0–100 score with a plain-language verdict. The score combines three checks: a neural-network model trained to recognise generated imagery, inspection of the file's metadata for camera make, model, lens and exposure data, and sensor-noise analysis. Error Level Analysis is shown in the breakdown for reference but carries no weight in the score, because it measures compression history rather than synthesis.</p>
+          <p>Open Verdict on your iPhone, pick the photo from your library (or, with Verdict Pro, share it straight into the app), and it returns a 0–100 score with a plain-language verdict. The score combines three checks: a neural-network model trained to recognise generated imagery, inspection of the file's metadata for camera make, model, lens and exposure data, and sensor-noise analysis. Error Level Analysis is shown in the breakdown for reference but carries no weight in the score, because it measures compression history rather than synthesis.</p>
           <p>You can also do a lot of this by hand, without any app — see the full guide to <a href="how-to-tell-if-an-image-is-ai-generated">how to tell if an image is AI-generated</a>.</p>
         </div>
         <div class="feature">
           <h3>Is there an iPhone app that detects AI-generated images?</h3>
-          <p>Yes — Verdict. It checks both photos and video, runs entirely on the iPhone with no account and no uploads, and is free to download with five free checks to try it. Verdict Pro adds unlimited checks and unlocks the full per-check breakdown, and starts with a free trial (3 days monthly, 7 days yearly).</p>
+          <p>Yes — Verdict. It checks both photos and video, runs entirely on the iPhone with no account and no uploads, and is free to download with five free checks to try it. Verdict Pro adds unlimited checks, unlocks the full per-check breakdown and lets you check images straight from the share sheet, and starts with a free trial (3 days monthly, 7 days yearly).</p>
         </div>
         <div class="feature">
           <h3>Can it check videos too?</h3>
@@ -92,7 +102,7 @@
         </div>
         <div class="feature">
           <h3>What does it cost?</h3>
-          <p>Free to download, and your first five checks are free. Verdict Pro adds unlimited checks and unlocks the full evidence breakdown, as either a monthly subscription or a yearly plan that costs about 35% less per month. Monthly starts with a 3-day free trial, yearly with a 7-day free trial. Prices are shown in the App Store and on the in-app upgrade screen.</p>
+          <p>Free to download, and your first five checks are free. Verdict Pro adds unlimited checks, unlocks the full evidence breakdown and lets you check images from the share sheet, as either a monthly subscription or a yearly plan that costs about 35% less per month. Monthly starts with a 3-day free trial, yearly with a 7-day free trial. Family Sharing is supported. Prices are shown in the App Store and on the in-app upgrade screen.</p>
         </div>
       </div>
     </div>
@@ -102,7 +112,7 @@
     <div class="container">
       <h2>Your photos and videos never leave your phone.</h2>
       <p>Every analyzer — the AI model, noise, ELA, and metadata checks, and the per-frame video analysis — runs on-device, so no photo or video ever reaches a server.</p>
-      <p>No third-party SDKs. No tracking. Just anonymous feature counts with no identifier. <a href="privacy">Read the policy</a>.</p>
+      <p>No third-party tracking, analytics or advertising SDKs. No tracking. Just anonymous feature counts with no identifier. <a href="privacy">Read the policy</a>.</p>
     </div>
   </section>
 

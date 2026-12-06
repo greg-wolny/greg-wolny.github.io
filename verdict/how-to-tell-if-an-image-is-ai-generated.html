@@ -37,7 +37,7 @@
       <p class="backlink"><a href="/verdict/">Verdict</a> → Guide</p>
 
       <h1>How to tell if an image is AI-generated</h1>
-      <p class="effective">Last updated 17 August 2026</p>
+      <p class="effective">Last updated 6 December 2026</p>
 
       <div class="answer">
         <p><strong>No single tell proves an image is AI-generated.</strong> The reliable method is to stack four independent checks — the file's <strong>metadata</strong>, whether the image <strong>appears elsewhere online</strong>, <strong>physical consistency</strong> in light and reflections, and an <strong>automated detector</strong> that scores the pixels themselves — then weigh them together.</p>
@@ -182,7 +182,8 @@
         <h2>Doing this on an iPhone</h2>
         <p><a href="/verdict/">Verdict</a> is an AI image and video detector for iPhone that runs these checks for you. It scores a photo or video from 0–100, shows a plain-language verdict, and lists what each individual check found — including when one check disagrees with the overall result, which is the case worth looking at closely.</p>
         <p>It runs the neural model, the metadata check and sensor-noise analysis, weighted by how much each is actually worth; Error Level Analysis is shown in the breakdown for reference but deliberately contributes nothing to the score, for the reason described above. For video it samples 15 frames across the clip and takes the median.</p>
-        <p>Everything runs on the device. Nothing is uploaded, there is no account, and it works in airplane mode. It is free to download with five free checks; Verdict Pro adds unlimited checks and unlocks the full per-check breakdown, starting with a free trial.</p>
+        <p>One honest caveat, given the section above: Verdict's metadata check leans toward AI when camera data is missing, because generated files almost never carry it. That means screenshots and re-shared photos start from a higher score, so read the per-check breakdown before trusting a borderline result.</p>
+        <p>Everything runs on the device. Nothing is uploaded, there is no account, and it works in airplane mode. It is free to download with five free checks; Verdict Pro adds unlimited checks, unlocks the full per-check breakdown and lets you check images straight from the share sheet, starting with a free trial.</p>
         <p class="cta"><a href="https://apps.apple.com/app/id6788504545">Download on the App Store</a></p>
       </div>
 
@@ -237,7 +238,7 @@
     "headline": "How to tell if an image is AI-generated",
     "description": "A practical guide to checking whether a photo or video is AI-generated: metadata, reverse image search, physical inconsistencies, and what automated detectors actually measure.",
     "datePublished": "2026-08-17",
-    "dateModified": "2026-08-17",
+    "dateModified": "2026-12-06",
     "author": {
       "@type": "Person",
       "name": "Greg Wolny",
@@ -323,10 +324,10 @@
       },
       {
         "@type": "Question",
-        "name": "Is there a free way to check an image without an app?",
+        "name": "Is there a free way to do this without an app?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Check the metadata in Photos on iPhone, Preview on Mac or File Explorer properties on Windows; run the image through Google Lens or TinEye; and zoom to 300 percent to inspect reflections and background text. Those three checks cost nothing and resolve most everyday questions."
+          "text": "Yes, and it covers most cases. Check the metadata in Photos, Preview or File Explorer; run the image through Google Lens or TinEye; and zoom in on reflections and background text. Those three cost nothing and resolve the majority of everyday questions. A detector adds value mainly when the file has been stripped of metadata and does not appear anywhere else."
         }
       }
     ]

@@ -35,10 +35,10 @@
   <article class="doc">
     <div class="container">
       <h1>Privacy Policy</h1>
-      <p class="effective">Effective 2026-05-05. Last updated 2026-10-24.</p>
+      <p class="effective">Effective 2026-05-05. Last updated 2026-12-06.</p>
 
       <div class="summary">
-        <p>Postcard is built so your recordings stay on your iPhone and Apple Watch. We do not run servers, we do not collect analytics, and we do not include any third-party tracking or advertising SDKs.</p>
+        <p>Postcard is built so your recordings stay on your iPhone and Apple Watch. They are never uploaded, the app has no account and no analytics, and we do not include any third-party tracking or advertising SDKs.</p>
       </div>
 
       <h2>What stays on your device</h2>
@@ -58,19 +58,27 @@
         <li><strong>Speech Recognition</strong> — required by Apple's API for on-device transcription.</li>
         <li><strong>Location (While Using)</strong> — when granted, Postcard reads your location at the moment of capture so a moment can be tagged with a place name. The coordinate is sent to Apple's reverse-geocoding service to translate it into a human-readable name (e.g. "Riverside Park"); the name is then stored on your device. Postcard does not share location with anyone else.</li>
         <li><strong>Location (Always)</strong> — only requested if you turn on the optional Place prompts feature (a Postcard Pro feature). Postcard then asks the operating system to wake the app when you arrive at a place you have explicitly saved on a map (e.g. "Home", "Office"). iOS only invokes the app when you cross one of those boundaries; Postcard does not run continuously and does not record a track of your movements. The list of saved places is stored on your device.</li>
-        <li><strong>Calendar</strong> — when granted, Postcard reads your active or upcoming calendar events to tag a moment with a meeting name and to power the optional post-meeting capture prompt. All reads are local.</li>
-        <li><strong>Photos</strong> — when granted, lets you attach a photo to a moment (a Postcard Pro feature).</li>
+        <li><strong>Calendar</strong> — when granted, Postcard reads your active or upcoming calendar events to tag a moment with a meeting name and to power the optional post-meeting capture prompt. All reads are local. Postcard writes an event only when you tap Add to calendar on a moment (a Postcard Pro feature).</li>
+        <li><strong>Reminders</strong> — only when you tap Add to task on a moment (a Postcard Pro feature). Postcard creates one reminder with the moment's title and a short excerpt, and never reads or changes your existing reminders.</li>
+        <li><strong>Camera</strong> — only when you choose to take a photo to attach to a moment (a Postcard Pro feature). The photo stays on your phone with the recording.</li>
+        <li><strong>Photos</strong> — lets you attach a photo to a moment (a Postcard Pro feature).</li>
         <li><strong>HealthKit</strong> (Apple Watch) — when granted, the Watch reads workout end times to offer the optional post-workout capture prompt (a Postcard Pro feature). Reads are on-device only.</li>
         <li><strong>Notifications</strong> — when granted, Postcard schedules local notifications. No remote push servers are used.</li>
       </ul>
 
       <h2>What Postcard does <em>not</em> do</h2>
       <ul>
-        <li>We do not operate any servers or backends. Postcard ships without one.</li>
-        <li>We do not collect analytics or telemetry of any kind.</li>
+        <li>We do not upload your recordings, transcripts, summaries or moments anywhere. The only server involved is a small relay for the feedback you choose to send (see below).</li>
+        <li>The app does not collect analytics or telemetry of any kind.</li>
         <li>We do not include third-party SDKs for advertising, tracking, attribution, crash reporting, or social media.</li>
         <li>We do not sell, share, or rent any data, because we have no data to sell.</li>
       </ul>
+
+      <h2>Sending feedback</h2>
+      <p>Settings → Send feedback is optional. When you tap Send, Postcard sends your message, the category you picked, the app version and build, your iOS version, your device type (for example "iPhone"), your language settings and the time you sent it to our relay, which emails it to the developer. Nothing is sent unless you tap Send, and no recordings, transcripts or moments are ever attached. Feedback is used only to answer you and to fix what you reported.</p>
+
+      <h2>iCloud</h2>
+      <p>To keep the free trial fair across reinstalls, Postcard stores one value — the date your trial started — in your iCloud key-value storage and your device Keychain. No recordings and no moment content go to iCloud.</p>
 
       <h2>Apple Watch sync</h2>
       <p>Audio recorded on your Apple Watch is transferred to your paired iPhone using Apple's WatchConnectivity framework, which moves files locally between the two devices over Bluetooth or peer-to-peer Wi-Fi. The transfer never goes through any server.</p>
@@ -78,11 +86,11 @@
       <h2>Sharing postcards with friends</h2>
       <p>Postcard offers several share variants from a moment, and what travels depends on which one you pick:</p>
       <ul>
-        <li><strong>Send to a friend</strong> and <strong>Postcard</strong> both share a rendered postcard <em>image</em> only — no audio, no transcript, no embedded place coordinates. The recipient sees a picture.</li>
-        <li><strong>Postcard file (with audio)</strong> exports a self-contained <code>.postcard</code> file attached to a regular iMessage (or AirDrop, Mail, etc.). Before sending, Postcard shows you exactly what will be included; you can withhold the audio, the photo, the place name, or the transcript individually. Whatever toggles you turn off are simply absent from the file — they are never sent in any other way.</li>
+        <li><strong>Send to a friend</strong> and <strong>Postcard</strong> both share a rendered postcard <em>image</em> — the title, place name, date, caption, a short line from your transcript and any attached photo, drawn as a picture. No audio file and no coordinates. The recipient sees a picture.</li>
+        <li><strong>Postcard file (with audio)</strong> exports a self-contained <code>.postcard</code> file attached to a regular iMessage (or AirDrop, Mail, etc.). Before sending, Postcard shows you exactly what will be included; you can withhold the audio, the photo, the place name, or the transcript individually. The file always contains a picture of the postcard as it looks in the app — in the current version that picture still shows the place, a short line from the transcript and the photo even when you turn those off; the toggles control the audio, the full transcript, the photo file and the place name stored alongside it. Sending from the Postcard app inside iMessage never includes audio.</li>
         <li><strong>Audio recording</strong>, <strong>Text summary</strong>, and <strong>Full transcript</strong> each share that single component on its own.</li>
       </ul>
-      <p>Apple delivers all of these between your device and the recipient's. Postcard runs no servers in this path either.</p>
+      <p>Apple delivers all of these between your device and the recipient's. No server of ours is in this path.</p>
       <p>The only sender-identifying information in any postcard is the display name you typed in Settings. Postcard does not include your account ID, device ID, IP address, contact handle, location coordinates, or any other identifier.</p>
       <p>The iMessage you send also carries a link to <a href="share">a small page on this site</a> so recipients who don't have Postcard installed can find it on the App Store. The page is static — it knows nothing about you, the recipient, or the postcard you sent.</p>
       <p>When you receive a postcard from a friend, the contents are saved into your Postcard library only after you tap "Save to timeline." Received postcards are marked visually so you can tell them apart from your own captures, and they are excluded from Ask retrieval and the streak counter by default. You can opt them in to Ask in Settings.</p>
@@ -91,12 +99,12 @@
       <p>Postcard Pro is sold as either a monthly auto-renewable subscription or a one-time non-consumable in-app purchase, both via Apple's StoreKit. Apple processes the transaction; we receive only the entitlement status and never see your payment details.</p>
 
       <h2>This website</h2>
-      <p>These web pages count visits anonymously, so we can tell which pages are read and which sites send people here. Each page view sends the page's name and the kind of site you came from (a search engine, an AI assistant, the App Store — never the address itself). There are no cookies and nothing is stored on your device. To tell visitors apart for a single day, the server keeps a one-way hash of your IP address and browser type mixed with a random value that is deleted at the end of that day; your IP address itself is never stored, and nothing can link one day's visit to another's.</p>
+      <p>These web pages count visits anonymously, so we can tell which pages are read and which sites send people here. Each page view sends the page's name, the address of the page that linked here and any source tag on the link (such as utm_source=chatgpt.com); our server turns those into the kind of site you came from — a search engine, an AI assistant, the App Store — and never stores the address or the tag. There are no cookies and nothing is stored on your device. To tell visitors apart for a single day, the server keeps a one-way hash of your IP address and browser type mixed with a random value that is deleted at the end of that day; your IP address itself is never stored, and nothing can link one day's visit to another's.</p>
       <h2>Children's privacy</h2>
       <p>Postcard is not directed at children under 13 and does not knowingly collect personal information from them. Because Postcard does not collect personal information from anyone, this is largely moot.</p>
 
       <h2>Changes to this policy</h2>
-      <p>If Postcard ever changes how it handles data — for example, if a future version adds optional iCloud sync — we will update this page, bump the effective date above, and surface the change inside the app before it takes effect.</p>
+      <p>If Postcard ever changes how it handles data — for example, if a future version adds optional iCloud sync of your moments — we will update this page, bump the effective date above, and surface the change inside the app before it takes effect.</p>
 
       <h2>Contact</h2>
       <p>Questions or concerns? Email <a href="mailto:gwolny@me.com">gwolny@me.com</a>.</p>
